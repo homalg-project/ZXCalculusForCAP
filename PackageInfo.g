@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "ZXCalculusForCAP",
 Subtitle := "The category of ZX-diagrams",
-Version := "2026.10-01",
-Date := "2026-10-18",
+Version := "2026.11-01",
+Date := "2026-12-02",
 License := "GPL-2.0-or-later",
 
 Persons := [
